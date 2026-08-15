@@ -1,0 +1,15 @@
+# Python 环境与缓存
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# 工具生成目录
+.impeccable/
+.codex/
+node_modules/
+
+# 日志与临时文件
+*.log
+*.tmp
+taskids.txt
