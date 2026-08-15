@@ -39,3 +39,8 @@ pip install Pillow numpy imageio-ffmpeg
 
 - 完整抠图方案对比与代码：见仓库 `yiyu-intern-logs` 的 `tech-notes/抠图方案与代码_小鸟与成长树.md`
 - 透明动图制作规范（流程/参数/校验清单）：见同仓库 `tech-notes/`
+
+## 关于 .gitignore
+
+本仓库的 `.gitignore` 排除 `.venv/`、`__pycache__/`、`*.log`、`taskids.txt` 等环境与临时文件。核心原则：**密钥绝不进仓库**（用 `$env:ARK_API_KEY` 环境变量读取）、**本机绝对路径不硬编码**、**工具生成目录不提交**。详见 `github-repos/README.md` 的「.gitignore 说明」。
+
